@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        
+        
+        .top-nav a i {
+    /* 아이콘 크기 키우기 (원하는 만큼 숫자 조절) */
+    font-size: 30px; 
+    
+    /* 아이콘 색상 설정 (예: 흰색 또는 로고와 어울리는 색) */
+    color: white; 
+    
+    /* 간격 조정 (아이콘 사이의 간격) */
+    margin: 0 15px; 
+}
+
+
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        .container {
+            height:100vh;
+            overflow-y: scroll;
+            scroll-snap-type: y mandatory;
+            scroll-behavior:smooth;
+        }
+        
+
+
+        .section {
+            height:100vh;
+            scroll-snap-align: start;
+        }
+        #sec1 {
+            background: linear-gradient(135deg, #ff9500, #ffee00);
+        }
+         #sec2 {
+            background: linear-gradient(135deg, #dcf044, #1bd678);
+        }
+         #sec3 {
+            background: linear-gradient(135deg, #ff51e8, #140c4c);
+        }
+        .top-nav {
+            position: fixed;
+            top:50px;
+            left:50%;
+            transform:translate(-50%);
+        }
+         *
+        {
+            font-family: 'Bagel Fat One', cursive;
+            height: 50px;
+            align-items: flex-end;
+        } 
+        .center-img {
+  display: block;
+  margin: 0 auto;
+  margin-top: 200px; /* 원하는 만큼 숫자 조절 */
+}
+        
+    </style>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div id="wrap">
+
+        
+        <nav class="top-nav">
+            <a href="#sec1"><i class="fas fa-sun"></i></a>
+            <a href="#sec2"><i class="fas fa-cloud-sun"></i></a>
+            <a href="#sec3"><i class="fas fa-moon"></i></a>
+        </nav>
+        <div class="container">
+            <section class="section-inner section" id="sec1">
+                <div class="section-inner">
+                    <h1>MORNING</h1>
+                    <p>Hmm... Mushroom is still sleeping.<br>
+                        It's time to be very sleepy.<br>
+                         But I wish he'd wake up soon.</p>
+                </div>
+            <img src="img/mashroom1.png" alt="버섯" style="width: 300px; height: 300px;"  class="center-img">
+
+            </section>
+            <section class="section-inner section" id="sec2">
+                <div class="section-inner">
+                    <h1>AFTERNOON</h1>
+                    <p>What? Are you still sleeping?<br>
+                         I think it's time to wake up... <br>
+                         You're such a sleepyhead.</p>
+                </div>
+                  <img src="img/mashroom2.png" alt="버섯" style="width: 300px; height: 300px;"  class="center-img">
+            </section>
+            <section class="section-inner section" id="sec3">
+                <div class="section-inner">
+                    <h1>NIGHT</h1>
+                    <p>This is not right.<br>
+                         I can't just keep showing your sleeping face to the guests.<br>
+                         wake up!</p>
+                </div>
+                <img src="img/mashroom3.png" alt="버섯" style="width: 300px; height: 300px;"  class="center-img">
+            </section>
+        </div>
+         <footer>
+            <p>copy&copy;suchagoodday</p>
+            <ul>
+                <li class="instagram"><a href="https://www.instagram.com/"target="_blank">instagram</a></li>
+                <li class="site"><a href="https://www.nihhs.go.kr/mushroom/"target="_blank">more</a></li>
+            </ul>
+
+        </footer>
+
+    </div>
+
+    
+</body>
+</html>

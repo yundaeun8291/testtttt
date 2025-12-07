@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Barrio&family=Gaegu&family=Sigmar+One&display=swap" rel="stylesheet">
+    <style>
+     header label[for="navToggle"] 
+     {
+    font-size: 60px; 
+    line-height: 1;
+     }
+
+
+
+    header label[for="navToggle"] 
+     {
+    font-size: 60px; 
+    line-height: 1;}
+
+
+     a {
+    text-decoration: none; 
+    color: inherit; }
+
+    
+* { outline: none !important;}
+
+a:active, a:focus, button:active, button:focus 
+{
+    outline: none !important;
+    border: none !important; 
+}
+
+
+
+
+        .text-block {
+            text-align: left;
+            font-size: 130px;
+        }
+        *
+        {
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        ul {
+            list-style:none;
+        }
+        header {
+            position: sticky;
+            top:0;
+            display:flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            height: 80px;
+            background: rgb(255, 145, 1);
+            padding-left: 50px;
+            padding-right: 50px;
+        }
+        .MASHROOM {
+            padding-left: 50px;
+        }
+        #navToggle {
+            display: none;
+        }
+        .side-nav {
+            position: fixed;
+             top:0;
+            left:100%;
+            width: 30%;
+            height: 100vh;
+            background: #7ba218;
+            transition:all.5s ease-in-out;
+        }
+        .hamburger {
+            font-size: 40px;
+        }
+        #navToggle:checked ~ .side-nav {
+            transform:translateX(-100%);
+        }
+        .btn-close {
+            position: absolute;
+            font-size:40px;
+            top: 30px;
+            right:30px;
+            cursor:pointer;
+        }
+        .content {
+            height:200vh;
+        }
+        *
+        {
+            font-family: 'Bagel Fat One', cursive;
+        } 
+
+
+
+
+
+        /* ========FOOTER======= */
+footer {
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    height: 60px;
+    background: rgb(125, 145, 11);
+    padding: 0 40px;
+}
+footer > ul {
+    display: flex;
+    gap:32px;
+}
+footer a {
+    width:65px;
+    height:65px;
+    text-indent:-9999px;
+    overflow: hidden;
+}
+
+
+
+
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <div id="wrap">
+        <header>
+            <input type="checkbox" id="navToggle">
+            <h1><a href="#">MASHROOM</a></h1>
+            <label for="navToggle">🍄‍🟫</label>
+            <nav class="side-nav">
+                <ul>
+                    <li><a href="index.html">home</a></li>
+                    <li><a href="weather.html">weather</a></li>
+                    <li><a href="photo.html">photo</a></li>
+                </ul>
+                <label for="navToggle" class="btn-close">x</label>
+            </nav>
+        </header>
+        <main class="content">
+            <img src="img/img_album.png" alt="나무 그루터기 위에서 자라는 버섯" style="width: 600px; height: 600px;">
+            <img src="img/line.png" alt="화살표" style="width:200px; height:100px;">
+
+    
+
+         <p class="long-description-text">
+            Hey! Here!
+            There are many food ingredients in the world, but I like this one.<br>
+            It has a variety of varieties and is delicious. It's delicious no matter how you cook it. I like it steamed, grilled, boiled, stir-fried, and even made into broth with just this ingredient.<br>
+            I also like seasonings. Spicy, sweet, salty, sour, tangy, mild, savory, etc. Just thinking about it makes me happy.<br>
+            Just thinking about this ingredient makes me excited and nervous!! Ah.. Sorry, did I talk too much? Could it be you...
+            Hmm......
+         </p> 
+
+              <div class="text-block">
+            Do <br>
+            you like <br>
+            MASHROOM?
+
+            <img src="img/tree.png" alt="나무" style="width:200px; height:200px;">
+        </div>
+
+
+         <footer>
+            <p>copy&copy;suchagoodday</p>
+            <ul>
+                <li class="instagram"><a href="https://www.instagram.com/"target="_blank">instagram</a></li>
+                <li class="site"><a href="https://www.nihhs.go.kr/mushroom/"target="_blank">more</a></li>
+            </ul>
+
+        </footer>
+
+        
+        </main>
+    </div>
+</body>
+</html>
